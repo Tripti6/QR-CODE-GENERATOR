@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR CODE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glass-container">
+        <header class="app-header">
+            <h1>QR Engine</h1>
+            <p>Generate high-quality QR codes instantly</p>
+        </header>
+
+        <div class="content-box">
+            <div class="input-wrapper">
+                <input type="text" id="qr-payload" placeholder="Enter URL or Text..." autocomplete="off">
+                <button id="trigger-btn">Generate Now</button>
+            </div>
+
+            <div class="qr-output" id="output-panel">
+                <div class="img-frame">
+                    <img id="final-qr" src="" alt="Scan Me">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
